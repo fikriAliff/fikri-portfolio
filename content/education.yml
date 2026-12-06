@@ -1,0 +1,8 @@
+items:
+  - id: mmu
+    institution: Multimedia University
+    qualification: Diploma in Information Technology
+    start: 2018-07
+    end: 2021-02
+    cgpa: 3.84
+    awards: [Book Award]

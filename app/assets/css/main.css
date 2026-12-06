@@ -1,0 +1,48 @@
+@import "tailwindcss";
+/* Scan the whole app explicitly so lazily-loaded pages always get their classes in dev. */
+@source "../../";
+
+/*
+ * Palette as CSS variables so pages can switch theme.
+ * Dark is the default (html.dark); `.theme-light` forces light inside a subtree (the gallery).
+ */
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Fraunces", ui-serif, Georgia, serif;
+
+  --color-paper: var(--paper);
+  --color-plaster: var(--plaster);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-oak: #b8916a;
+  --color-sea: #0e5a63;
+  --color-sea-deep: #062a33;
+  --color-foam: #cfe9e6;
+  --color-dusk: #f0a868;
+}
+
+:root, .theme-light {
+  --paper: #f6f4ef;
+  --plaster: #ecebe6;
+  --ink: #1b1b1a;
+  --muted: #6b6a66;
+  --line: #d9d6cf;
+  color-scheme: light;
+}
+
+/* Variables inherit, so `.theme-light` re-declaring them is enough to keep the gallery light. */
+:root.dark {
+  --paper: #0f1011;
+  --plaster: #191b1c;
+  --ink: #ecebe6;
+  --muted: #9b9890;
+  --line: #2a2c2e;
+  color-scheme: dark;
+}
+
+html, body { background: var(--paper); color: var(--ink); transition: background-color .3s, color .3s; }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+
+.panel-enter-active, .panel-leave-active { transition: transform .45s cubic-bezier(.2,.8,.2,1), opacity .3s; }
+.panel-enter-from, .panel-leave-to { transform: translateX(24px); opacity: 0; }

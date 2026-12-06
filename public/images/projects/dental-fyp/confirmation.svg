@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#f3f6f9"/>
+<rect x="0" y="0" width="1600" height="76" rx="0" fill="#ffffff"/>
+<rect x="0" y="76" width="1600" height="1" rx="0" fill="#e3e8ee"/>
+<rect x="48" y="18" width="40" height="40" rx="12" fill="#0e7490"/>
+<path transform="translate(56,26) scale(1.0)" fill="#fff" d="M12 2c-2.2 0-3.3 1-5 1S4 2 2.8 3.2C1 5 1.6 8.6 2.6 11c.8 2 1.2 4.2 1.5 6.4.3 2.3.8 4.6 2.3 4.6 1.6 0 1.9-2.6 2.4-4.6.4-1.6 1.1-2.4 3.2-2.4s2.8.8 3.2 2.4c.5 2 .8 4.6 2.4 4.6 1.5 0 2-2.3 2.3-4.6.3-2.2.7-4.4 1.5-6.4 1-2.4 1.6-6-.2-7.8C20 2 18.7 3 17 3s-2.8-1-5-1z"/>
+<text x="102" y="46" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#16202a" text-anchor="start">Dental Appointment System</text>
+<text x="980" y="45" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#6b7785" text-anchor="start">Book</text>
+<text x="1057.6" y="45" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0e7490" text-anchor="start">My appointments</text>
+<rect x="1057.6" y="72" width="141.0" height="4" rx="2" fill="#0e7490"/>
+<text x="1238.6" y="45" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#6b7785" text-anchor="start">Dentists</text>
+<text x="1353.8" y="45" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#6b7785" text-anchor="start">Help</text>
+<circle cx="1530" cy="38" r="18" fill="#e0f2f5"/>
+<text x="1530" y="44" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0e7490" text-anchor="middle">AS</text>
+<rect x="64" y="120" width="760" height="820" rx="16" fill="#ffffff" stroke="#e3e8ee" stroke-width="1"/>
+<circle cx="444" cy="230" r="52" fill="#dcfce7"/>
+<path d="M418 230 l18 18 l36 -38" fill="none" stroke="#15803d" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="444" y="330" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#16202a" text-anchor="middle">Booking confirmed</text>
+<text x="444" y="364" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#6b7785" text-anchor="middle">We've sent the details to your email and phone.</text>
+<rect x="120" y="404" width="648" height="300" rx="14" fill="#f3f6f9"/>
+<text x="152" y="452" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#6b7785" text-anchor="start">Booking no.</text>
+<text x="736" y="452" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#16202a" text-anchor="end">DAS-20201118-0042</text>
+<text x="152" y="496" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#6b7785" text-anchor="start">Treatment</text>
+<text x="736" y="496" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#16202a" text-anchor="end">Scaling &amp; polishing</text>
+<text x="152" y="540" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#6b7785" text-anchor="start">Dentist</text>
+<text x="736" y="540" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#16202a" text-anchor="end">Dr. Aisyah Rahman</text>
+<text x="152" y="584" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#6b7785" text-anchor="start">Date</text>
+<text x="736" y="584" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#16202a" text-anchor="end">Wednesday, 18 November 2020</text>
+<text x="152" y="628" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#6b7785" text-anchor="start">Time</text>
+<text x="736" y="628" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#16202a" text-anchor="end">10:00 AM (about 45 minutes)</text>
+<text x="152" y="672" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#6b7785" text-anchor="start">Clinic</text>
+<text x="736" y="672" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#16202a" text-anchor="end">Level 1, Room 3</text>
+<rect x="120" y="730" width="648" height="72" rx="12" fill="#fef3c7"/>
+<text x="148" y="763" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#b45309" text-anchor="start">Please arrive 10 minutes early.</text>
+<text x="148" y="787" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#b45309" text-anchor="start">Need to change it? You can reschedule up to 24 hours before.</text>
+<rect x="120" y="836" width="312" height="56" rx="10" fill="#0e7490"/>
+<text x="276.0" y="870.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">Add to calendar</text>
+<rect x="456" y="836" width="312" height="56" rx="10" fill="#ffffff" stroke="#e3e8ee" stroke-width="1"/>
+<text x="612.0" y="870.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#16202a" text-anchor="middle">Reschedule</text>
+<rect x="848" y="120" width="688" height="420" rx="16" fill="#ffffff" stroke="#e3e8ee" stroke-width="1"/>
+<text x="876" y="164" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#16202a" text-anchor="start">Upcoming appointments</text>
+<rect x="876" y="196" width="632" height="126" rx="12" fill="#ffffff" stroke="#e3e8ee" stroke-width="1"/>
+<rect x="900" y="218" width="82" height="82" rx="12" fill="#e0f2f5"/>
+<text x="941" y="260" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#0e7490" text-anchor="middle">18</text>
+<text x="941" y="284" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0e7490" text-anchor="middle">NOV</text>
+<text x="1008" y="252" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#16202a" text-anchor="start">Scaling &amp; polishing</text>
+<text x="1008" y="280" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7785" text-anchor="start">10:00 AM · Dr. Aisyah Rahman</text>
+<rect x="1388" y="238" width="96.54" height="27" rx="13.5" fill="#dcfce7"/>
+<text x="1436.27" y="257" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">Confirmed</text>
+<rect x="876" y="346" width="632" height="126" rx="12" fill="#ffffff" stroke="#e3e8ee" stroke-width="1"/>
+<rect x="900" y="368" width="82" height="82" rx="12" fill="#e0f2f5"/>
+<text x="941" y="410" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#0e7490" text-anchor="middle">16</text>
+<text x="941" y="434" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0e7490" text-anchor="middle">DEC</text>
+<text x="1008" y="402" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#16202a" text-anchor="start">Check-up &amp; cleaning</text>
+<text x="1008" y="430" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7785" text-anchor="start">9:30 AM · Dr. Aisyah Rahman</text>
+<rect x="1388" y="388" width="80.42" height="27" rx="13.5" fill="#fef3c7"/>
+<text x="1428.21" y="407" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#b45309" text-anchor="middle">Pending</text>
+<rect x="848" y="564" width="688" height="376" rx="16" fill="#ffffff" stroke="#e3e8ee" stroke-width="1"/>
+<text x="876" y="608" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#16202a" text-anchor="start">Past visits</text>
+<text x="876" y="650" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7785" text-anchor="start">12 Aug 2020</text>
+<text x="1040" y="650" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#16202a" text-anchor="start">Tooth filling</text>
+<text x="1040" y="676" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#6b7785" text-anchor="start">Dr. Wong Mei</text>
+<text x="1508" y="658" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0e7490" text-anchor="end">View notes →</text>
+<rect x="876" y="692" width="632" height="1" rx="0" fill="#e3e8ee"/>
+<text x="876" y="736" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7785" text-anchor="start">20 Feb 2020</text>
+<text x="1040" y="736" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#16202a" text-anchor="start">Check-up &amp; cleaning</text>
+<text x="1040" y="762" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#6b7785" text-anchor="start">Dr. Aisyah Rahman</text>
+<text x="1508" y="744" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0e7490" text-anchor="end">View notes →</text>
+<rect x="876" y="778" width="632" height="1" rx="0" fill="#e3e8ee"/>
+<text x="876" y="822" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7785" text-anchor="start">05 Sep 2019</text>
+<text x="1040" y="822" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#16202a" text-anchor="start">Tooth extraction</text>
+<text x="1040" y="848" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#6b7785" text-anchor="start">Dr. Kumar Raj</text>
+<text x="1508" y="830" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0e7490" text-anchor="end">View notes →</text>
+</svg>

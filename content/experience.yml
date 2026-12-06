@@ -1,0 +1,86 @@
+# Newest first. The Gallery and Coaster sort by start date.
+items:
+  - id: afed-edafy
+    company: AFED Digital / EDAFY Sdn Bhd
+    location: TODO
+    start: TODO          # month/year you joined AFED Digital
+    end: present
+    current: true
+    roles:
+      - { title: Product Engineer (EDAFY Sdn Bhd), start: TODO, end: present }
+      - { title: Software Developer (AFED Digital), start: TODO, end: TODO }
+    highlights:
+      - Built and maintained a full F&B operations platform covering procurement, ordering and licensing.
+      - Currently engineering oil & gas products for a geophysics portfolio.
+      - Grew from Software Developer to Product Engineer, owning features from requirements to release.
+      - TODO - add 1-2 measurable wins (users, outlets, time saved, data volume)
+    leadership:
+      - Lead, QHSE Spiritual & Mental Health - TODO one line on what you run
+    stack: [TODO]
+
+  - id: mysolution
+    company: MySolution Tech Sdn Bhd
+    location: Cyberjaya, Selangor
+    start: 2024-04
+    end: TODO
+    roles: [{ title: Software Developer }]
+    highlights:
+      - Developed and maintained web and mobile apps with Laravel and Flutter.
+      - Gathered requirements across teams and delivered custom solutions on deadline.
+      - Provided technical support and monitored servers and databases for stability.
+    stack: [Laravel, Flutter, MySQL]
+
+  - id: belmont
+    company: Belmont Technologies Sdn Bhd
+    location: Kuala Lumpur
+    start: 2023-07
+    end: 2024-03
+    roles: [{ title: Software Engineer }]
+    highlights:
+      - Diagnosed and fixed software and system issues at the root cause.
+      - Worked with developers and product managers to turn user feedback into improvements.
+    stack: [TODO]
+
+  - id: fintech-worldwide
+    company: Fintech Worldwide Sdn Bhd
+    location: Cyberjaya, Selangor
+    start: 2021-10
+    end: 2023-06
+    roles: [{ title: Junior Full Stack Developer }]
+    highlights:
+      - Built responsive UIs with Vue.js and Tailwind CSS.
+      - Built RESTful APIs in Laravel and integrated them on the Vue front end.
+      - Wrote unit tests and took part in code reviews.
+    stack: [Vue.js, Tailwind CSS, Laravel, MySQL]
+
+  - id: risau
+    company: Risau.io Sdn Bhd
+    location: Cyberjaya, Selangor
+    start: 2021-03
+    end: 2021-09
+    roles: [{ title: Junior Front-end Developer }]
+    highlights:
+      - Built web and mobile apps with Flutter and Laravel from design wireframes.
+      - Integrated REST APIs and maintained database schemas and migrations.
+    stack: [Flutter, Laravel]
+
+  - id: raudhahpay
+    company: RaudhahPay Sdn Bhd
+    location: Cyberjaya, Selangor
+    start: 2020-11
+    end: 2021-01
+    roles: [{ title: Mobile App Developer (Internship) }]
+    highlights:
+      - First production work - Flutter mobile app UI and REST API integration.
+    stack: [Flutter, Dart]
+
+  - id: mechacode
+    company: Mechacode Sdn Bhd
+    location: Nilai, Negeri Sembilan
+    start: 2024-12
+    end: TODO            # still teaching?
+    type: part-time
+    roles: [{ title: Robotics / Coding Instructor }]
+    highlights:
+      - Teaches programming and robotics to kids aged 6-15 using Scratch, Python and Arduino.
+      - Designs project-based activities for algorithmic thinking and teamwork.

@@ -1,0 +1,44 @@
+# Each project = a "bay" in the Gallery: a print plus its screenshots hung beside it.
+# Screenshots: put files in public/images/projects/<id>/ and list them under `images`
+# (PNG, JPG, WebP or SVG; landscape ~16:10 looks best; up to 4 are hung, all show in the panel).
+# Blur client data if the project is under NDA.
+# `room`: education | projects (default) - which Gallery room the project hangs in.
+items:
+  - id: dental-fyp
+    name: Dental Appointment System
+    context: Final year project · Multimedia University
+    room: education
+    summary: A web system where patients book dental appointments online, and clinic staff manage dentists' schedules and the day's bookings.
+    modules: [Online booking, Dentist schedules, Clinic dashboard, Booking confirmation]
+    role: TODO          # e.g. Sole developer
+    stack: [TODO]       # e.g. PHP, MySQL, Bootstrap
+    impact: TODO
+    images:
+      - /images/projects/dental-fyp/booking.svg
+      - /images/projects/dental-fyp/dashboard.svg
+      - /images/projects/dental-fyp/confirmation.svg
+    images_note: UI recreated for this portfolio   # remove once you swap in real screenshots
+    link: null
+
+  - id: fnb-platform
+    name: F&B Operations Platform
+    company: afed-edafy
+    summary: End-to-end system for F&B businesses covering procurement, ordering, licensing and more.
+    modules: [Procurement, Ordering, Licensing, TODO]
+    role: TODO
+    stack: [TODO]
+    impact: TODO
+    images: []
+    link: null          # internal - shown as a case study
+
+  - id: og-geophysics
+    name: Oil & Gas Geophysics Portfolio
+    company: afed-edafy
+    summary: Products supporting a geophysics portfolio in the oil & gas sector.
+    role: TODO
+    stack: [TODO]
+    impact: TODO
+    images: []
+    link: null
+
+  # TODO - add side projects (this portfolio counts)

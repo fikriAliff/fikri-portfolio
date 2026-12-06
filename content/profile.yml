@@ -1,0 +1,20 @@
+name: Fikri Aliff Mohd Fazli
+title: Product Engineer
+tagline: TODO - one line, e.g. "Building products from F&B ops to geophysics, one commit at a time."
+location: Putrajaya, Malaysia   # city only; full address and phone stay off the public site
+years_experience: 5
+summary: >
+  Software developer turned Product Engineer with 5 years of experience building web and
+  mobile products with Vue/Nuxt, Laravel and Flutter. Currently at EDAFY Sdn Bhd (AFED Digital),
+  building systems for F&B operations and oil & gas geophysics.
+languages: [Bahasa Malaysia (Native), English (Fluent), Arabic (Conversational)]
+contact:
+  email: fikri1281.fa@gmail.com
+  linkedin: https://www.linkedin.com/in/fikri-aliff/
+  github: TODO
+  cv_pdf: /cv/fikri-aliff-cv.pdf   # TODO - export the updated resume here
+hobbies:
+  scuba:
+    certification: TODO   # e.g. PADI Open Water / Advanced
+    favourite_sites: []   # TODO - shown as easter-egg signs in the reef
+    favourite_creature: sea turtle   # TODO - confirm

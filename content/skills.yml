@@ -1,0 +1,8 @@
+languages: [PHP, JavaScript, Dart, SQL, GO]   # TODO add TypeScript if used
+frontend: [Laravel, Vue.js, Nuxt, Tailwind CSS, Bootstrap, jQuery]
+mobile: [Flutter]
+backend: [Laravel, GO, RESTful APIs, SOAP]
+databases: [MySQL, MongoDB, PostgresSQL]
+tools: [Git, GitHub, GitLab, Bitbucket, Azure DevOps]
+creative: [Three.js / TresJS, Blender]
+soft: [Communication, Problem-solving, Collaboration, Adaptability, Time Management, Continuous Learning]
